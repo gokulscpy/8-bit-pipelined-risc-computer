@@ -112,17 +112,17 @@ The processor supports the following instructions.
 
 ## Processor Design
 
-![Custom 8-bit Pipelined RISC Processor](images/cpu.png)
+![Custom 8-bit Pipelined RISC Processor](CPU_Arch.png)
 
 ## Demonstrations
 
-### Video 1 – Processor Architecture and Working
+### Video 1 – Multiplication program (7x6=42)
 
-[Watch Video 1](YOUR_FIRST_VIDEO_LINK)
+[Example_Multiply](https://youtu.be/KqxWuq4Owds)
 
-### Video 2 – Instruction Execution and Programming
+### Video 2 – Drawing a heart by calculating addresses
 
-[Watch Video 2](YOUR_SECOND_VIDEO_LINK)
+[Example_Heart]((https://youtu.be/ykqQ5A_yCls))
 
 ## Python Assembler
 
@@ -142,14 +142,14 @@ The assembler was developed by modifying, improving, and extending an existing i
 
 ### Assembler Source Code
 
-[View assembler.py](assembler/assembler.py)
+[View assembler.py](assembler.py)
 
 ## Example Assembly Programs
 
 Two example assembly programs are included to demonstrate programming and instruction execution on the processor.
 
-- [Example 1](assembler/Example_Codes/example1.asm)
-- [Example 2](assembler/Example_Codes/example2.asm)
+- [Example 1](multiply.asm)
+- [Example 2](heart.asm)
 
 ## Tools and Technologies
 
