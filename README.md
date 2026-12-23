@@ -122,7 +122,7 @@ The processor supports the following instructions.
 
 ### Video 2 – Drawing a heart by calculating addresses
 
-[Example_Heart]((https://youtu.be/ykqQ5A_yCls))
+[Example_Heart](https://youtu.be/ykqQ5A_yCls)
 
 ## Python Assembler
 
